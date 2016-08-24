@@ -1,1 +1,1 @@
-Welcome to the zodream wiki!
+ALL TO OPEN SOURCE!
